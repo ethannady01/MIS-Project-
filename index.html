@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethan Nady - Personal Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Ethan Nady</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#hobbies" class="nav-link">Hobbies</a>
+                <a href="#discovery" class="nav-link">Discovery</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#career" class="nav-link">Career</a>
+                <a href="#game" class="nav-link">Game</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="container">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Hi, I'm <span class="highlight">Ethan Nady</span></h1>
+                    <p class="hero-subtitle">Professional Sales</p>
+                    <p class="hero-description">
+                        Welcome to my website! I am currently a junior at UMD and am in the Labovitz School of Business and Economics. I am a professional sales major and I am interested in becoming a medical tool sales representative. Below are some of my hobbies. As you navigate through my website you will learn more about me and my career interests along with personal interests.
+                    </p>
+                    
+                    <!-- Quick Stats -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Programming Languages</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="#career" class="btn btn-primary">View My Work</a>
+                        <a href="#discovery" class="btn btn-secondary">See My Learning</a>
+                        <a href="#hobbies" class="btn btn-outline">My Hobbies</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-card">
+                        <div class="profile-image">
+                            <img src="IMG_1573.JPG" alt="Ethan Nady" class="profile-photo">
+                        </div>
+                        <div class="profile-info">
+                            <h3>Ethan Nady</h3>
+                            <p>Professional Sales</p>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Featured Content -->
+            <div class="home-featured">
+                <div class="featured-grid">
+                    <div class="featured-card">
+                        <div class="featured-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Current Focus</h3>
+                        <p>I am currently in school at UMD and am a junior majoring in professional sales.</p>
+                    </div>
+                    
+                    <div class="featured-card">
+                        <div class="featured-icon">
+                            <i class="fas fa-golf-ball-tee"></i>
+                        </div>
+                        <h3>Current Focus</h3>
+                        <p>Improving my golf game and exploring new courses. Recently joined a local golf league and working on my handicap.</p>
+                        <div class="current-stats">
+                            <span class="current-stat">85 Handicap</span>
+                            <span class="current-stat">25 Rounds This Year</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Featured Hobbies -->
+            <div class="home-hobbies">
+                <h2 class="section-subtitle">My Favorite Hobbies</h2>
+                <div class="hobbies-showcase">
+                    <div class="hobby-card-featured">
+                        <div class="hobby-image-wrapper">
+                            <img src="golf-hobby.svg" alt="Golf" class="hobby-image">
+                        </div>
+                        <div class="hobby-card-content">
+                            <h3>Golf</h3>
+                            <p>Perfecting my swing and enjoying the strategic challenge of golf. Love the precision and mental focus required for each shot.</p>
+                            <div class="hobby-stats-mini">
+                                <span><strong>85</strong> Handicap</span>
+                                <span><strong>25</strong> Rounds/Year</span>
+                            </div>
+                            <a href="#hobbies" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-card-featured">
+                        <div class="hobby-image-wrapper">
+                            <img src="disc-golf-hobby.svg" alt="Disc Golf" class="hobby-image">
+                        </div>
+                        <div class="hobby-card-content">
+                            <h3>Disc Golf</h3>
+                            <p>Enjoying the casual and social aspect of disc golf. Great way to combine outdoor activity with friendly competition.</p>
+                            <div class="hobby-stats-mini">
+                                <span><strong>12</strong> Courses</span>
+                                <span><strong>15</strong> Discs</span>
+                            </div>
+                            <a href="#hobbies" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Welcome Video -->
+            <div class="home-welcome-video">
+                <h2 class="section-subtitle">Welcome Video</h2>
+                <div class="welcome-video-container">
+                    <div class="video-wrapper">
+                        <video 
+                            src="E3239E5D-76F7-498B-9CA0-3054BFF12D82.MP4" 
+                            controls 
+                            class="welcome-video"
+                            style="width: 100%; height: 100%;">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="home-quick-links">
+                <h3>Quick Navigation</h3>
+                <div class="quick-links-grid">
+                    <a href="#career" class="quick-link">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Career</span>
+                    </a>
+                    <a href="#hobbies" class="quick-link">
+                        <i class="fas fa-golf-ball-tee"></i>
+                        <span>Hobbies</span>
+                    </a>
+                    <a href="#discovery" class="quick-link">
+                        <i class="fas fa-rocket"></i>
+                        <span>Learning</span>
+                    </a>
+                    <a href="#game" class="quick-link">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Game</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" class="section">
+        <div class="container">
+            <h2 class="section-title">Career Interests</h2>
+            
+            <!-- Company 1 -->
+            <div class="company-section">
+                <div class="company-header">
+                    <h3 class="company-name">
+                        <i class="fas fa-building"></i>
+                        Stryker Corporation
+                    </h3>
+                    <div class="company-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: careers@stryker.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>Phone: (269) 385-2600</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://www.stryker.com" target="_blank">www.stryker.com</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Bloomington, Minnesota</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="company-content">
+                    <div class="content-block">
+                        <h4 class="content-title">
+                            <i class="fas fa-heart"></i>
+                            Why I'm Interested
+                        </h4>
+                        <p class="content-text">
+                            Stryker Corporation represents an exceptional opportunity for me to pursue my passion for medical device sales. As a global leader in medical technologies with over 80 years of innovation, Stryker's reputation for developing cutting-edge products that improve patient outcomes aligns perfectly with my career goal of becoming a medical tool sales representative. The company's presence in Bloomington, Minnesota, provides an ideal location for me as I'm already familiar with the Minnesota market and can leverage my connections from attending UMD. Stryker's commitment to integrity, accountability, and performance resonates with my professional values, and I'm drawn to their culture of working together with healthcare professionals to make healthcare better. The opportunity to represent products that impact over 150 million patients annually while building a meaningful sales career is exactly the kind of challenging and rewarding path I'm seeking in the medical device industry.
+                        </p>
+                    </div>
+                    
+                    <div class="content-block">
+                        <h4 class="content-title">
+                            <i class="fas fa-check-circle"></i>
+                            My Qualifications
+                        </h4>
+                        <p class="content-text">
+                            I am currently a junior at the University of Minnesota Duluth in the Labovitz School of Business and Economics, pursuing a Bachelor's degree in Professional Sales. My academic coursework has provided me with a strong foundation in sales methodologies, customer relationship management, consultative selling techniques, and strategic business development. I have developed excellent communication skills through presentations and coursework focused on building rapport and understanding client needs. My experience networking with professionals at career fairs and industry events has honed my ability to connect with people and establish meaningful business relationships. Additionally, my involvement in activities like golf tournaments has taught me discipline, strategic thinking, and the value of building long-term relationships - all essential skills for success in medical device sales. I am eager to apply my sales education and interpersonal skills to help Stryker continue its mission of making healthcare better while growing my career in medical device sales.
+                        </p>
+                    </div>
+                    
+                    <div class="content-block">
+                        <h4 class="content-title">
+                            <i class="fas fa-link"></i>
+                            Skills & Interests Alignment
+                        </h4>
+                        <p class="content-text">
+                            My skills and interests align perfectly with Stryker's needs for successful medical device sales representatives. My professional sales education has equipped me with consultative selling skills that mirror the approach needed when working with healthcare professionals to understand their specific needs and recommend appropriate medical solutions. My passion for building relationships, demonstrated through 15 years of golf and using it as a networking tool at career fairs, directly translates to the relationship-driven nature of medical device sales where trust and long-term partnerships with surgeons and hospital administrators are crucial. My strategic thinking skills, developed through years of competitive golf where each shot requires careful planning, help me approach sales situations thoughtfully and anticipate client needs. My ability to connect with people through shared interests like sports creates natural conversation starters with potential clients, and my persistence in improving my game over time mirrors the dedication needed to build a successful sales territory. As a Minnesota-based student familiar with the local healthcare market, I understand the regional dynamics that can help Stryker effectively serve medical facilities throughout the area. My commitment to continuous learning and improvement, combined with my professional sales foundation, positions me to quickly understand Stryker's products and contribute to their mission of making healthcare better.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Company 2 -->
+            <div class="company-section">
+                <div class="company-header">
+                    <h3 class="company-name">
+                        <i class="fas fa-building"></i>
+                        FreezPak Logistics
+                    </h3>
+                    <div class="company-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email: info@freezpak.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>Phone: (651) 555-0123</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Website: <a href="https://www.freezpak.com" target="_blank">www.freezpak.com</a></span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Location: Saint Paul, Minnesota</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="company-content">
+                    <div class="content-block">
+                        <h4 class="content-title">
+                            <i class="fas fa-heart"></i>
+                            Why I'm Interested
+                        </h4>
+                        <p class="content-text">
+                            FreezPak Logistics presents an exciting opportunity for me to begin my sales career in the logistics and cold storage industry. I'm drawn to this sales representative position because it offers hands-on experience in B2B sales, building relationships with businesses that rely on temperature-controlled storage and distribution solutions. The logistics industry is essential to supply chains and provides diverse learning opportunities. The Saint Paul location is perfect for me as it's within the Twin Cities metro area where I've built connections through my time at UMD, and I'm familiar with the local business landscape. This role would allow me to develop my consultative selling skills while helping businesses solve their cold storage and logistics challenges. I'm excited about the opportunity to learn about supply chain solutions and contribute to FreezPak's growth while building my career in professional sales.
+                        </p>
+                    </div>
+                    
+                    <div class="content-block">
+                        <h4 class="content-title">
+                            <i class="fas fa-check-circle"></i>
+                            My Qualifications
+                        </h4>
+                        <p class="content-text">
+                            As a junior studying Professional Sales at the University of Minnesota Duluth's Labovitz School of Business and Economics, I have developed a strong foundation in sales principles, customer relationship management, and business development strategies. My coursework has prepared me to understand client needs, present solutions effectively, and build lasting business relationships. I have demonstrated my networking and relationship-building abilities through successful interactions at career fairs and industry events. My experience golfing with professionals and using it as a networking tool has taught me how to connect with people and establish rapport quickly. I am a quick learner who can absorb product knowledge and industry specifics, and my communication skills enable me to effectively articulate value propositions to potential clients. I am motivated, goal-oriented, and ready to apply my sales education to help FreezPak Logistics grow their client base while developing my professional sales expertise.
+                        </p>
+                    </div>
+                    
+                    <div class="content-block">
+                        <h4 class="content-title">
+                            <i class="fas fa-link"></i>
+                            Skills & Interests Alignment
+                        </h4>
+                        <p class="content-text">
+                            My skills and background align well with what FreezPak Logistics needs in a sales representative. My professional sales education has equipped me with consultative selling techniques that are essential for understanding client logistics challenges and recommending appropriate cold storage solutions. My ability to build relationships, demonstrated through 15 years of golf where I've networked with diverse professionals, directly translates to the relationship-driven nature of B2B logistics sales. My strategic thinking skills help me analyze potential client needs and develop tailored solutions. My persistence and dedication, shown through years of improving my golf game, mirror the commitment needed to prospect, follow up, and close deals in a competitive sales environment. My familiarity with the Minnesota market, particularly the Twin Cities area where Saint Paul is located, gives me local knowledge that can help identify opportunities and understand regional business dynamics. My communication skills allow me to clearly explain complex logistics solutions to potential clients, and my goal-oriented mindset positions me to meet and exceed sales targets while contributing to FreezPak's continued success.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section id="hobbies" class="section">
+        <div class="container">
+            <h2 class="section-title">My Hobbies & Interests</h2>
+            
+            <!-- Section 1: Detailed Descriptions -->
+            <div class="hobby-main-section">
+                <h3 class="hobby-section-title">
+                    <i class="fas fa-info-circle"></i>
+                    Detailed Descriptions of My Hobbies & Favorite Activities
+                </h3>
+                
+                <div class="hobby-descriptions-grid">
+                    <div class="hobby-description-card">
+                        <div class="hobby-icon-large">
+                            <i class="fas fa-golf-ball-tee"></i>
+                        </div>
+                        <h4>Golf</h4>
+                        <p>Perfecting my swing and enjoying the strategic challenge of golf. Love the precision and mental focus required for each shot. I participate in local golf tournaments and charity events, practice regularly at the driving range, and enjoy playing on championship courses. I have a handicap of 85 and play about 25 rounds per year.</p>
+                        <div class="hobby-stats-mini">
+                            <span><strong>85</strong> Handicap</span>
+                            <span><strong>25</strong> Rounds/Year</span>
+                            <span><strong>5</strong> Years</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-description-card">
+                        <div class="hobby-icon-large">
+                            <i class="fas fa-tv"></i>
+                        </div>
+                        <h4>Watching Sports</h4>
+                        <p>Passionate about following various sports leagues and teams. Love the strategy, competition, and excitement of live sports. I'm a die-hard Minnesota Vikings fan and Iowa State Cyclones supporter. I also follow NBA basketball, especially March Madness, and enjoy summer nights at the ballpark watching MLB.</p>
+                        <div class="hobby-stats-mini">
+                            <span><strong>5</strong> Leagues</span>
+                            <span><strong>3</strong> Games/Week</span>
+                            <span><strong>10</strong> Years</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-description-card">
+                        <div class="hobby-icon-large">
+                            <i class="fas fa-compact-disc"></i>
+                        </div>
+                        <h4>Disc Golf</h4>
+                        <p>Enjoying the casual and social aspect of disc golf. Great way to combine outdoor activity with friendly competition. I play regular rounds with friends and the local disc golf community, and participate in local tournaments and events. I've played 12 different courses and have a collection of 15 discs.</p>
+                        <div class="hobby-stats-mini">
+                            <span><strong>12</strong> Courses</span>
+                            <span><strong>15</strong> Discs</span>
+                            <span><strong>3</strong> Years</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-description-card">
+                        <div class="hobby-icon-large">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <h4>Being Outside</h4>
+                        <p>Love spending time in nature and the great outdoors. Whether it's hiking, camping, or just enjoying fresh air. I explore trails regularly, enjoy overnight camping trips, and have visited 8 national parks. Being in nature helps me recharge and stay connected to the environment.</p>
+                        <div class="hobby-stats-mini">
+                            <span><strong>50</strong> Hikes/Year</span>
+                            <span><strong>12</strong> Camping Trips</span>
+                            <span><strong>8</strong> National Parks</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hobby-description-card">
+                        <div class="hobby-icon-large">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h4>Exploring New Places</h4>
+                        <p>Always seeking new adventures and discovering hidden gems. Love the excitement of visiting places I've never been. I take spontaneous road trips, document my travels through photography, and have visited 15 states, 8 countries, and over 100 cities. Each new place teaches me something different.</p>
+                        <div class="hobby-stats-mini">
+                            <span><strong>15</strong> States</span>
+                            <span><strong>8</strong> Countries</span>
+                            <span><strong>100+</strong> Cities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 2: Pictures Showcase -->
+            <div class="hobby-main-section">
+                <h3 class="hobby-section-title">
+                    <i class="fas fa-images"></i>
+                    Pictures Showcasing My Interests
+                </h3>
+                
+                <div class="hobby-images-grid">
+                    <div class="hobby-image-card">
+                        <div class="hobby-image-wrapper">
+                            <img src="IMG_1655.jpg" alt="Golf" class="hobby-showcase-image">
+                        </div>
+                        <p class="image-caption">golf</p>
+                    </div>
+                    
+                    <div class="hobby-image-card">
+                        <div class="hobby-image-wrapper">
+                            <img src="IMG_1659.jpg" alt="Disc Golf" class="hobby-showcase-image">
+                        </div>
+                        <p class="image-caption">Disc Golf</p>
+                    </div>
+                    
+                    <div class="hobby-image-card">
+                        <div class="hobby-image-wrapper">
+                            <img src="IMG_1412.JPG" alt="Exploring" class="hobby-showcase-image">
+                        </div>
+                        <p class="image-caption">Exploring</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 3: Personal Stories & Experiences -->
+            <div class="hobby-main-section">
+                <h3 class="hobby-section-title">
+                    <i class="fas fa-book-open"></i>
+                    Personal Stories & Experiences Related to My Hobbies
+                </h3>
+                
+                <div class="hobby-stories-content">
+                    <div class="hobby-story-block">
+                        <h4>Golf</h4>
+                        <p>I have been playing golf ever since I was 4 years old. One of my favorite memories golfing was with my dad and my brothers at the Honda Classic in Palm Beaches in Florida.</p>
+                    </div>
+                    
+                    <div class="hobby-story-block">
+                        <h4>Watching Sports</h4>
+                        <p>As a die-hard Minnesota Vikings fan and Iowa State Cyclones supporter, watching sports has been a major part of my life for over a decade. Some of my favorite memories include gathering with friends to watch Vikings playoff games - the energy and excitement of those games is unmatched, and cheering with fellow fans creates an incredible sense of community. Following the Iowa State Cyclones has given me a special connection to my home state, and I never miss their games during the season. I also love the intensity of March Madness and NBA playoff basketball, where every play matters and the strategic elements of the game really shine. Summer nights at the ballpark watching MLB games provide a different kind of experience - the relaxed atmosphere combined with exciting moments creates perfect memories. Watching sports has taught me about strategy, teamwork, and perseverance, and it's always a great way to bond with friends and family over shared passion and friendly competition.</p>
+                    </div>
+                    
+                    <div class="hobby-story-block">
+                        <h4>Disc Golf</h4>
+                        <p>Disc golf has become one of my favorite ways to spend time with friends and enjoy the outdoors. Over the past three years, I've explored 12 different courses and built a collection of 15 discs, each with its own purpose. Some of my best memories include weekend rounds with friends where we'd discover new courses around Minnesota and compete in friendly games. Playing in local tournaments has been exciting - the competitive atmosphere combined with the social aspect creates a unique experience. There have been plenty of funny moments on the course, like when I threw a disc into a tree or spent way too long searching for a lost disc in the brush. The casual nature of disc golf makes it accessible for everyone, and it's always a great way to catch up with friends while getting some exercise. Whether it's a quick round after class or a longer tournament on the weekend, disc golf provides the perfect balance of competition, relaxation, and social connection that I really value.</p>
+                    </div>
+                    
+                    <div class="hobby-story-block">
+                        <h4>Being Outside & Exploring</h4>
+                        <p>Living in Duluth near Lake Superior has given me incredible opportunities to explore the great outdoors. I love hiking along the Superior Hiking Trail and discovering hidden waterfalls in the North Shore area. Some of my favorite adventures include camping trips with friends where we'd wake up early to watch the sunrise over Lake Superior and spending weekends exploring the state parks around Minnesota. The natural beauty of the area reminds me why being outside is so important to me - it's where I can truly disconnect and recharge, whether it's a peaceful solo hike or an exciting group camping trip. Exploring new trails and places has taught me to appreciate the journey as much as the destination.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Section 4: Why These Activities Are Important -->
+            <div class="hobby-main-section">
+                <h3 class="hobby-section-title">
+                    <i class="fas fa-heart"></i>
+                    Why These Activities Are Important to Me
+                </h3>
+                
+                <div class="hobby-importance-content">
+                    <div class="hobby-importance-block">
+                        <h4>Personal Growth & Balance</h4>
+                        <p>These hobbies create essential balance between my academic responsibilities and personal well-being. After long study sessions, golf or disc golf helps me decompress and clear my mind. The physical activity from hiking and exploring keeps me healthy and energized, which directly improves my focus in school. When stressed about exams, watching a Vikings game with friends provides a needed mental reset. The discipline required to practice regularly has taught me time management skills that prevent burnout.</p>
+                    </div>
+                    
+                    <div class="hobby-importance-block">
+                        <h4>Connections & Relationships</h4>
+                        <p>My hobbies have been the foundation for my strongest relationships. Golfing with my dad and brothers at the Honda Classic created cherished memories and gave us uninterrupted time to connect. Through disc golf, I've met people in Duluth who share my interests. Watching sports with friends helps us bond over our shared passion, and hiking has introduced me to fellow outdoor enthusiasts. These connections have taught me how to find common ground with anyone, which is crucial for building client rapport in sales.</p>
+                    </div>
+                    
+                    <div class="hobby-importance-block">
+                        <h4>Life Skills & Values</h4>
+                        <p>Each hobby has developed specific skills that apply to all aspects of my life. Golf taught me resilience - one bad shot doesn't define a round, and you must reset mentally for the next opportunity. Disc golf showed me that consistent practice leads to measurable improvement over time. Being outside has developed my problem-solving skills when facing unexpected challenges. Watching sports has sharpened my analytical abilities and critical thinking. These activities have instilled values of perseverance, integrity, and respect that guide my decisions daily.</p>
+                    </div>
+                    
+                    <div class="hobby-importance-block">
+                        <h4>Future & Career</h4>
+                        <p>My hobbies are directly relevant to my career path in medical tool sales. Golf is a powerful networking tool - I've used it to connect with professionals at career fairs. The strategic thinking I practice on the golf course helps me plan sales approaches. My ability to engage through shared sports interests creates natural conversation openers with clients. The patience and persistence I've learned from 15 years of golf translates directly to the sales process. These hobbies demonstrate that I'm relationship-focused and committed to continuous improvement - key traits for success in professional sales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discovery Section -->
+    <section id="discovery" class="section">
+        <div class="container">
+            <h2 class="section-title">University of Minnesota Duluth</h2>
+            
+            <!-- Area 1: Why UMD -->
+            <div class="umd-section">
+                <h3 class="umd-section-title">
+                    <i class="fas fa-graduation-cap"></i>
+                    Why I Chose University of Minnesota Duluth
+                </h3>
+                <div class="umd-content-block">
+                    <p class="umd-content-text">
+                        I chose University of Minnesota Duluth because of its strong business programs and the exceptional opportunities available in the Labovitz School of Business and Economics. The Professional Sales program at UMD provides exactly the kind of hands-on, practical education I was looking for to launch my career in sales. The smaller class sizes and dedicated faculty create an environment where I can receive personalized attention and build meaningful relationships with professors who truly invest in student success. UMD's location in Duluth offers unique advantages - it's close enough to the Twin Cities for networking and career opportunities, while providing a more intimate campus experience. The university's commitment to student success and career readiness, combined with strong industry connections, has given me access to internships, career fairs, and networking events that directly support my goal of entering medical device sales. Additionally, UMD's beautiful campus setting near Lake Superior provides an inspiring environment for both learning and personal growth.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Area 2: Duluth & Surrounding Area -->
+            <div class="umd-section">
+                <h3 class="umd-section-title">
+                    <i class="fas fa-map-marked-alt"></i>
+                    What I Love About Duluth & The Surrounding Area
+                </h3>
+                <div class="umd-content-block">
+                    <p class="umd-content-text">
+                        Living in Duluth has been an incredible experience, and the natural beauty of the area is one of my favorite aspects. The proximity to Lake Superior provides stunning views and countless opportunities for outdoor activities. I love exploring the Superior Hiking Trail and discovering hidden waterfalls along the North Shore. The outdoor lifestyle here perfectly complements my hobbies - I can easily access disc golf courses, hiking trails, and beautiful spots for photography. The community in Duluth is welcoming and supportive, with great local restaurants and coffee shops that create a cozy small-town feel. The vibrant downtown area offers unique shops and cultural events that add character to the city. Being able to watch sunrises over Lake Superior and spend weekends exploring state parks makes Duluth feel like the perfect blend of outdoor adventure and college town atmosphere. The change of seasons here is also spectacular, with each one bringing new activities and beautiful landscapes. All of this makes Duluth not just a place to study, but a place to truly live and enjoy life.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Area 3: UMD Marketing Video -->
+            <div class="umd-section">
+                <h3 class="umd-section-title">
+                    <i class="fas fa-video"></i>
+                    UMD Marketing Video (30+ seconds)
+                </h3>
+                <div class="umd-video-container">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://ai.invideo.io/watch/6gExCdSvId-" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen
+                            class="umd-video">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Area 4: Personal Experiences & Campus Highlights -->
+            <div class="umd-section">
+                <h3 class="umd-section-title">
+                    <i class="fas fa-star"></i>
+                    Personal Experiences & Campus Highlights
+                </h3>
+                <div class="umd-content-block">
+                    <p class="umd-content-text">
+                        My time at UMD has been filled with meaningful experiences that have shaped both my academic and personal growth. The Labovitz School of Business and Economics has provided excellent facilities and resources, including the business library and study spaces that have become some of my favorite spots on campus. My professional sales classes have been engaging and practical, with professors who bring real-world experience into the classroom. Attending career fairs and networking events hosted by the university has been invaluable - these opportunities have allowed me to connect with professionals in my field and explore career paths in medical device sales. I've enjoyed participating in business-related events and workshops that have expanded my understanding of the sales industry. The campus itself is beautiful, especially during fall when the leaves change colors, and the views of Lake Superior from certain spots on campus are breathtaking. The supportive learning environment and access to resources like the career center have been instrumental in helping me prepare for my future career. Overall, UMD has provided an excellent foundation for my professional development while offering a welcoming community where I can pursue both my academic and personal interests.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+        <div class="container">
+            <h2 class="section-title">Resume & Experience</h2>
+            <div class="resume-content">
+                <div class="resume-download">
+                    <div class="download-card">
+                        <i class="fas fa-download"></i>
+                        <h3>Download My Resume</h3>
+                        <p>Get a PDF copy of my complete resume with detailed experience and qualifications.</p>
+                        <button class="btn btn-primary" onclick="downloadResume()">Download PDF</button>
+                    </div>
+                </div>
+                <div class="experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Professional Sales Representative</h3>
+                            <h4>Current Position | 2022 - Present</h4>
+                            <p>Driving sales growth and building strong client relationships. Specializing in consultative selling and solution-based approaches.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Sales Associate</h3>
+                            <h4>Previous Company | 2020 - 2022</h4>
+                            <p>Developed expertise in customer relationship management and sales processes. Consistently exceeded sales targets and built lasting client partnerships.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <h3>Sales Support Specialist</h3>
+                            <h4>Entry Level Position | 2018 - 2020</h4>
+                            <p>Gained foundational experience in sales operations, customer service, and business development. Learned core sales principles and techniques.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Section -->
+    <section id="game" class="section">
+        <div class="container">
+            <h2 class="section-title">Interactive Game</h2>
+            <div class="game-container">
+                <div class="game-header">
+                    <h3>Memory Card Game</h3>
+                    <p>Test your memory by matching pairs of cards!</p>
+                </div>
+                <div class="game-stats">
+                    <div class="stat">
+                        <span class="stat-label">Moves:</span>
+                        <span class="stat-value" id="moves">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Matches:</span>
+                        <span class="stat-value" id="matches">0</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Time:</span>
+                        <span class="stat-value" id="timer">00:00</span>
+                    </div>
+                </div>
+                <div class="game-board" id="gameBoard">
+                    <!-- Cards will be generated by JavaScript -->
+                </div>
+                <div class="game-controls">
+                    <button class="btn btn-primary" onclick="startNewGame()">New Game</button>
+                    <button class="btn btn-secondary" onclick="resetGame()">Reset</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ethan Nady</h3>
+                    <p>Professional Sales</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#hobbies">Hobbies</a></li>
+                        <li><a href="#discovery">Discovery</a></li>
+                        <li><a href="#resume">Resume</a></li>
+                        <li><a href="#career">Career</a></li>
+                        <li><a href="#game">Game</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: ethan@example.com</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Ethan Nady. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
